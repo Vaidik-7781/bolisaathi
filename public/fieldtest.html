@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="robots" content="noindex">
+  <title>Field test · BoliSaathi</title>
+  <link rel="icon" href="/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/app.css">
+</head>
+<body>
+  <main class="verify fieldtest">
+    <p class="parchi-brand">BoliSaathi</p>
+    <h1>Field test</h1>
+    <p class="kisan-sub">Measures real accuracy: a real person speaks, the recogniser writes it down, and BoliSaathi's understanding is scored against what they meant. Ask 5 or more people to read about 10 bolis each, some in quiet and some with mandi noise playing nearby. Run the same prompts once with the browser mic and once with Wispr Flow to compare them. Then download the results.</p>
+    <form class="ft-setup" id="ftSetup" autocomplete="off">
+      <label class="setup-name">Speaker (initials, no full names)<input id="ftSpeaker" maxlength="12" required placeholder="RY"></label>
+      <label class="setup-name">Recogniser language<select id="ftLang"></select></label>
+      <label class="setup-name">Input<select id="ftInput">
+        <option value="mic">Browser mic</option>
+        <option value="flow">Wispr Flow</option>
+      </select></label>
+      <label class="setup-name">Conditions<select id="ftNoise">
+        <option value="quiet">Quiet room</option>
+        <option value="noise">Mandi noise playing nearby</option>
+        <option value="outdoor">Outdoors / real yard</option>
+      </select></label>
+    </form>
+    <section class="ft-card">
+      <p class="ft-mode"><label><input type="radio" name="ftMode" value="prompt" checked> Read a prompt</label> <label><input type="radio" name="ftMode" value="free"> Free boli (say anything, then enter what you meant)</label></p>
+      <p class="ft-prompt" id="ftPrompt" dir="auto"></p>
+      <button class="ptt ft-ptt" id="ftPtt" type="button"><span class="ptt-label">Hold to speak</span><span class="ptt-sub" id="ftSub">Release when you finish</span></button>
+      <div class="flow-pad" id="ftFlowPad" hidden>
+        <label class="flow-help" for="ftFlow">Hold your Wispr Flow key, read the boli, and let go. It is scored 1.5 seconds after Flow stops typing.</label>
+        <textarea id="ftFlow" rows="3" dir="auto" spellcheck="false" placeholder="Wispr Flow types here…"></textarea>
+      </div>
+      <p class="transcript" id="ftHeard" dir="auto"></p>
+      <form class="ft-truth" id="ftTruth" hidden>
+        <p class="fc-note">What did you mean? Fill in the true values.</p>
+        <div class="ded-row">
+          <label>Lot<input name="lot_no" inputmode="numeric"></label>
+          <label>Farmer<input name="farmer_name"></label>
+          <label>Crop<select name="crop" id="ftCrop"></select></label>
+          <label>Quintal<input name="quantity_qtl" inputmode="decimal"></label>
+          <label>Rate<input name="rate_per_quintal" inputmode="decimal"></label>
+          <label>Buyer<input name="buyer_name"></label>
+        </div>
+        <button class="btn solid" type="submit">Score it</button>
+      </form>
+      <div id="ftResult" aria-live="polite"></div>
+      <p><button class="btn ghost" type="button" id="ftNext">Next prompt</button></p>
+    </section>
+    <section>
+      <h2>Results so far</h2>
+      <div id="ftSummary"></div>
+      <p><button class="btn solid small" type="button" id="ftJson">Download results (JSON)</button> <button class="btn ghost small" type="button" id="ftCsv">Download CSV</button> <button class="btn link" type="button" id="ftClear">Clear results on this phone</button></p>
+      <p class="fc-note">Combine downloads from several phones with <code>node scripts/fieldtest-report.js results/*.json</code>, which writes docs/FIELD_TEST.md.</p>
+    </section>
+    <p class="kisan-foot"><a href="/">BoliSaathi</a> · <a href="/check">Check this phone</a></p>
+  </main>
+  <script type="module" src="/js/fieldtest.js"></script>
+</body>
+</html>

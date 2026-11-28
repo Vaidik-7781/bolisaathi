@@ -1,0 +1,448 @@
+{
+ "note": "Held-out set v1. First blind score on 27 Nov 2026: 60.0% of sentences fully right, 92.1% of fields. The parser was then fixed for the general bugs it exposed, so this set is now part of the tuned set and a new held-out set (heldout.json) was written.",
+ "cases": [
+  [
+   "dheri 21 Prakash Patel 16 quintal gehu 2480 Mahalaxmi Traders",
+   {
+    "lot_no": 21,
+    "farmer_name": "Prakash Patel",
+    "crop": "Wheat",
+    "quantity_qtl": 16,
+    "rate_per_quintal": 2480,
+    "buyer_name": "Mahalaxmi Traders"
+   }
+  ],
+  [
+   "Dheri number 8. Kisan Babulal. 7 quintal chana. Rate 5,850. Kharidar Jain Brothers.",
+   {
+    "lot_no": 8,
+    "farmer_name": "Babulal",
+    "crop": "Chana",
+    "quantity_qtl": 7,
+    "rate_per_quintal": 5850,
+    "buyer_name": "Jain Brothers"
+   }
+  ],
+  [
+   "lot 33 gurmeet singh 45 quintal dhan 2389 rupaye bansal rice mills",
+   {
+    "lot_no": 33,
+    "farmer_name": "Gurmeet Singh",
+    "crop": "Paddy",
+    "quantity_qtl": 45,
+    "rate_per_quintal": 2389,
+    "buyer_name": "Bansal Rice Mills"
+   }
+  ],
+  [
+   "dheri 4 shankar lal das quintal soyabean saadhe chhiyattar sau maheshwari traders",
+   {
+    "lot_no": 4,
+    "farmer_name": "Shankar Lal",
+    "crop": "Soybean",
+    "quantity_qtl": 10,
+    "rate_per_quintal": 7650,
+    "buyer_name": "Maheshwari Traders"
+   }
+  ],
+  [
+   "Raju bhai ka 12 quintal makka 2150 me Goyal ko diya",
+   {
+    "farmer_name": "Raju",
+    "crop": "Maize",
+    "quantity_qtl": 12,
+    "rate_per_quintal": 2150,
+    "buyer_name": "Goyal"
+   }
+  ],
+  [
+   "dheri 11 sita devi 3 quintal 40 kilo pyaz 1650 kumar vegetable company",
+   {
+    "lot_no": 11,
+    "farmer_name": "Sita Devi",
+    "crop": "Onion",
+    "quantity_qtl": 3.4,
+    "rate_per_quintal": 1650,
+    "buyer_name": "Kumar Vegetable Co"
+   }
+  ],
+  [
+   "lot 2, Ashok, 25 quintal sarson, 6100 final, Agarwal Oil Mills",
+   {
+    "lot_no": 2,
+    "farmer_name": "Ashok",
+    "crop": "Mustard",
+    "quantity_qtl": 25,
+    "rate_per_quintal": 6100,
+    "buyer_name": "Agarwal Oil Mills"
+   }
+  ],
+  [
+   "dheri 19 ramprasad 1200 kilo gehu chaubees sau assi shree ram traders",
+   {
+    "lot_no": 19,
+    "farmer_name": "Ramprasad",
+    "crop": "Wheat",
+    "quantity_qtl": 12,
+    "rate_per_quintal": 2480,
+    "buyer_name": "Shree Ram Traders"
+   }
+  ],
+  [
+   "ढेरी 6 कमला बाई 8 क्विंटल चना 5900 रुपये अग्रवाल ट्रेडर्स",
+   {
+    "lot_no": 6,
+    "farmer_name": "कमला बाई",
+    "crop": "Chana",
+    "quantity_qtl": 8,
+    "rate_per_quintal": 5900,
+    "buyer_name": "अग्रवाल ट्रेडर्स"
+   }
+  ],
+  [
+   "ढेरी नंबर बारह, सुरेश पाटीदार, बीस क्विंटल सोयाबीन, छिहत्तर सौ बीस, महेश्वरी ट्रेडर्स",
+   {
+    "lot_no": 12,
+    "farmer_name": "सुरेश पाटीदार",
+    "crop": "Soybean",
+    "quantity_qtl": 20,
+    "rate_per_quintal": 7620,
+    "buyer_name": "महेश्वरी ट्रेडर्स"
+   }
+  ],
+  [
+   "lot 15 Balwinder 30 quintal kanak 2425 Garg and Sons",
+   {
+    "lot_no": 15,
+    "farmer_name": "Balwinder",
+    "crop": "Wheat",
+    "quantity_qtl": 30,
+    "rate_per_quintal": 2425,
+    "buyer_name": "Garg & Sons"
+   }
+  ],
+  [
+   "dheri 27 Vinod 18 qtl wheat 24 60 Sharma Traders",
+   {
+    "lot_no": 27,
+    "farmer_name": "Vinod",
+    "crop": "Wheat",
+    "quantity_qtl": 18,
+    "rate_per_quintal": 2460,
+    "buyer_name": "Sharma Traders"
+   }
+  ],
+  [
+   "dheri 30 Lakhan Singh pandrah quintal bajra 2600 final Yadav Agro",
+   {
+    "lot_no": 30,
+    "farmer_name": "Lakhan Singh",
+    "crop": "Bajra",
+    "quantity_qtl": 15,
+    "rate_per_quintal": 2600,
+    "buyer_name": "Yadav Agro"
+   }
+  ],
+  [
+   "Lot 41, farmer Meena Kumari, 6 quintal tur, rate 7,200 rupees, buyer Sai Enterprises",
+   {
+    "lot_no": 41,
+    "farmer_name": "Meena Kumari",
+    "crop": "Tur",
+    "quantity_qtl": 6,
+    "rate_per_quintal": 7200,
+    "buyer_name": "Sai Enterprises"
+   }
+  ],
+  [
+   "dheri 9 jagdish 22 quintal gehu do hazaar paanch sau bees gupta traders",
+   {
+    "lot_no": 9,
+    "farmer_name": "Jagdish",
+    "crop": "Wheat",
+    "quantity_qtl": 22,
+    "rate_per_quintal": 2520,
+    "buyer_name": "Gupta Traders"
+   }
+  ],
+  [
+   "dheri 14 Ramesh 40 bori 50 kilo wali gehu 2450 Balaji Traders",
+   {
+    "lot_no": 14,
+    "farmer_name": "Ramesh",
+    "crop": "Wheat",
+    "quantity_qtl": 20,
+    "rate_per_quintal": 2450,
+    "buyer_name": "Balaji Traders"
+   }
+  ],
+  [
+   "dheri 5 Hari Om 9 quintal moong 8100 Mittal Traders",
+   {
+    "lot_no": 5,
+    "farmer_name": "Hari Om",
+    "crop": "Moong",
+    "quantity_qtl": 9,
+    "rate_per_quintal": 8100,
+    "buyer_name": "Mittal Traders"
+   }
+  ],
+  [
+   "acha suniye dheri 17 Naresh 11 quintal soyabean 7580 Jain Traders",
+   {
+    "lot_no": 17,
+    "farmer_name": "Naresh",
+    "crop": "Soybean",
+    "quantity_qtl": 11,
+    "rate_per_quintal": 7580,
+    "buyer_name": "Jain Traders"
+   }
+  ],
+  [
+   "dheri 22 Om Prakash saadhe aath quintal chana 58 50 Patidar Trading",
+   {
+    "lot_no": 22,
+    "farmer_name": "Om Prakash",
+    "crop": "Chana",
+    "quantity_qtl": 8.5,
+    "rate_per_quintal": 5850,
+    "buyer_name": "Patidar Trading"
+   }
+  ],
+  [
+   "lot 3 Rekha 2 quintal 75 kilo pyaz 1720 Krishna Vegetables",
+   {
+    "lot_no": 3,
+    "farmer_name": "Rekha",
+    "crop": "Onion",
+    "quantity_qtl": 2.75,
+    "rate_per_quintal": 1720,
+    "buyer_name": "Krishna Vegetables"
+   }
+  ],
+  [
+   "dheri 10, Mukesh, sattais quintal makka, ikkis sau, Rathi Agro",
+   {
+    "lot_no": 10,
+    "farmer_name": "Mukesh",
+    "crop": "Maize",
+    "quantity_qtl": 27,
+    "rate_per_quintal": 2100,
+    "buyer_name": "Rathi Agro"
+   }
+  ],
+  [
+   "ਢੇਰੀ 7 ਗੁਰਪ੍ਰੀਤ ਸਿੰਘ 20 ਕੁਇੰਟਲ ਕਣਕ 2425 ਗਰਗ ਟਰੇਡਰਜ਼",
+   {
+    "lot_no": 7,
+    "farmer_name": "ਗੁਰਪ੍ਰੀਤ ਸਿੰਘ",
+    "crop": "Wheat",
+    "quantity_qtl": 20,
+    "rate_per_quintal": 2425,
+    "buyer_name": "ਗਰਗ ਟਰੇਡਰਜ਼"
+   }
+  ],
+  [
+   "dheri 35 Santosh 14 quintal gehu 2490 per quintal Bhagwati Traders",
+   {
+    "lot_no": 35,
+    "farmer_name": "Santosh",
+    "crop": "Wheat",
+    "quantity_qtl": 14,
+    "rate_per_quintal": 2490,
+    "buyer_name": "Bhagwati Traders"
+   }
+  ],
+  [
+   "dheri 26 Kalu Ram teen quintal lahsun 9500 Sanwariya Traders",
+   {
+    "lot_no": 26,
+    "farmer_name": "Kalu Ram",
+    "crop": "Garlic",
+    "quantity_qtl": 3,
+    "rate_per_quintal": 9500,
+    "buyer_name": "Sanwariya Traders"
+   }
+  ],
+  [
+   "Lot 18 Dinesh 5 quintal soybean 7,640 Rs Shiv Shakti Enterprises",
+   {
+    "lot_no": 18,
+    "farmer_name": "Dinesh",
+    "crop": "Soybean",
+    "quantity_qtl": 5,
+    "rate_per_quintal": 7640,
+    "buyer_name": "Shiv Shakti Enterprises"
+   }
+  ],
+  [
+   "dheri 13 Prem Singh tees quintal dhan teis sau navasi Arora Rice Mills",
+   {
+    "lot_no": 13,
+    "farmer_name": "Prem Singh",
+    "crop": "Paddy",
+    "quantity_qtl": 30,
+    "rate_per_quintal": 2389,
+    "buyer_name": "Arora Rice Mills"
+   }
+  ],
+  [
+   "dheri 1 Ganga Ram 6 quintal sarson 61 00 Bajaj Oil Mills",
+   {
+    "lot_no": 1,
+    "farmer_name": "Ganga Ram",
+    "crop": "Mustard",
+    "quantity_qtl": 6,
+    "rate_per_quintal": 6100,
+    "buyer_name": "Bajaj Oil Mills"
+   }
+  ],
+  [
+   "dheri 16 Mohan 19 quintal gehu 2410 final hai Sharma ji ko",
+   {
+    "lot_no": 16,
+    "farmer_name": "Mohan",
+    "crop": "Wheat",
+    "quantity_qtl": 19,
+    "rate_per_quintal": 2410,
+    "buyer_name": "Sharma"
+   }
+  ],
+  [
+   "dheri 28 Pushpa 4 quintal tamatar 1400 Fresh Agro",
+   {
+    "lot_no": 28,
+    "farmer_name": "Pushpa",
+    "crop": "Tomato",
+    "quantity_qtl": 4,
+    "rate_per_quintal": 1400,
+    "buyer_name": "Fresh Agro"
+   }
+  ],
+  [
+   "dheri 24 Bhagwan Das chaubees quintal soyabean chhihattar sau Agrawal Traders",
+   {
+    "lot_no": 24,
+    "farmer_name": "Bhagwan Das",
+    "crop": "Soybean",
+    "quantity_qtl": 24,
+    "rate_per_quintal": 7600,
+    "buyer_name": "Agrawal Traders"
+   }
+  ],
+  [
+   "lot 50 Harbans Lal 60 quintal kanak 2425 rupaye Mittal and Company",
+   {
+    "lot_no": 50,
+    "farmer_name": "Harbans Lal",
+    "crop": "Wheat",
+    "quantity_qtl": 60,
+    "rate_per_quintal": 2425,
+    "buyer_name": "Mittal & Co"
+   }
+  ],
+  [
+   "dheri 31 Rajendra 13 quintal 50 kilo chana 5875 Dhanlaxmi Traders",
+   {
+    "lot_no": 31,
+    "farmer_name": "Rajendra",
+    "crop": "Chana",
+    "quantity_qtl": 13.5,
+    "rate_per_quintal": 5875,
+    "buyer_name": "Dhanlaxmi Traders"
+   }
+  ],
+  [
+   "dheri 32 Ishwar Patel 18 quintal gehu, rate pachchis sau, Neema Traders",
+   {
+    "lot_no": 32,
+    "farmer_name": "Ishwar Patel",
+    "crop": "Wheat",
+    "quantity_qtl": 18,
+    "rate_per_quintal": 2500,
+    "buyer_name": "Neema Traders"
+   }
+  ],
+  [
+   "dheri 36 Laxmi Narayan 7 quintal moong 81 50 Agrawal and Sons",
+   {
+    "lot_no": 36,
+    "farmer_name": "Laxmi Narayan",
+    "crop": "Moong",
+    "quantity_qtl": 7,
+    "rate_per_quintal": 8150,
+    "buyer_name": "Agrawal & Sons"
+   }
+  ],
+  [
+   "dheri 37 Hukum Singh 9 quintal sarson saath sau paanch Goyal Oil Mills",
+   {
+    "lot_no": 37,
+    "farmer_name": "Hukum Singh",
+    "crop": "Mustard",
+    "quantity_qtl": 9,
+    "rate_per_quintal": 6005,
+    "buyer_name": "Goyal Oil Mills"
+   }
+  ],
+  [
+   "dheri 38 Sushila 10 quintal makka 2180 Kisan Agro Traders",
+   {
+    "lot_no": 38,
+    "farmer_name": "Sushila",
+    "crop": "Maize",
+    "quantity_qtl": 10,
+    "rate_per_quintal": 2180,
+    "buyer_name": "Kisan Agro Traders"
+   }
+  ],
+  [
+   "dheri 39 Nanda 2 quintal 20 kilo lahsun 9200 Malwa Traders",
+   {
+    "lot_no": 39,
+    "farmer_name": "Nanda",
+    "crop": "Garlic",
+    "quantity_qtl": 2.2,
+    "rate_per_quintal": 9200,
+    "buyer_name": "Malwa Traders"
+   }
+  ],
+  [
+   "dheri 40 Arjun 21 quintal gehu 2475 Balaji Traders ko becha",
+   {
+    "lot_no": 40,
+    "farmer_name": "Arjun",
+    "crop": "Wheat",
+    "quantity_qtl": 21,
+    "rate_per_quintal": 2475,
+    "buyer_name": "Balaji Traders"
+   }
+  ],
+  [
+   "Lot 42. Seller Venkat Rao. 25 quintal paddy. 2389 rupees. Buyer Sri Lakshmi Rice Mills.",
+   {
+    "lot_no": 42,
+    "farmer_name": "Venkat Rao",
+    "crop": "Paddy",
+    "quantity_qtl": 25,
+    "rate_per_quintal": 2389,
+    "buyer_name": "Sri Lakshmi Rice Mills"
+   }
+  ],
+  [
+   "dheri 43 Chhotu 8 quintal pyaz 15 50 Sai Vegetable Company",
+   {
+    "lot_no": 43,
+    "farmer_name": "Chhotu",
+    "crop": "Onion",
+    "quantity_qtl": 8,
+    "rate_per_quintal": 1550,
+    "buyer_name": "Sai Vegetable Co"
+   }
+  ]
+ ],
+ "first_blind_score": {
+  "sentences_all_right_pct": 60.0,
+  "fields_right_pct": 92.1
+ }
+}

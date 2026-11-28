@@ -1,0 +1,948 @@
+{
+ "Bajra": [
+  {
+   "year": "2013-14",
+   "season": "Kharif",
+   "msp": 1250,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2014-15",
+   "season": "Kharif",
+   "msp": 1250,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2015-16",
+   "season": "Kharif",
+   "msp": 1275,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2016-17",
+   "season": "Kharif",
+   "msp": 1330,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2017-18",
+   "season": "Kharif",
+   "msp": 1425,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2018-19",
+   "season": "Kharif",
+   "msp": 1950,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2019-20",
+   "season": "Kharif",
+   "msp": 2000,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2020-21",
+   "season": "Kharif",
+   "msp": 2150,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2021-22",
+   "season": "Kharif",
+   "msp": 2250,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2022-23",
+   "season": "Kharif",
+   "msp": 2350,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2023-24",
+   "season": "Kharif",
+   "msp": 2500,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2024-25",
+   "season": "Kharif",
+   "msp": 2625,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2025-26",
+   "season": "Kharif",
+   "msp": 2775,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2026-27",
+   "season": "Kharif",
+   "msp": 2900,
+   "source": "https://www.newsonair.gov.in/cabinet-approves-msp-for-kharif-crops-for-2026-27-season/"
+  }
+ ],
+ "Chana": [
+  {
+   "year": "2013-14",
+   "season": "Rabi",
+   "msp": 3100,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2014-15",
+   "season": "Rabi",
+   "msp": 3175,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2015-16",
+   "season": "Rabi",
+   "msp": 3500,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2016-17",
+   "season": "Rabi",
+   "msp": 4000,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2017-18",
+   "season": "Rabi",
+   "msp": 4400,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2018-19",
+   "season": "Rabi",
+   "msp": 4620,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2019-20",
+   "season": "Rabi",
+   "msp": 4875,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2020-21",
+   "season": "Rabi",
+   "msp": 5100,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2021-22",
+   "season": "Rabi",
+   "msp": 5230,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2022-23",
+   "season": "Rabi",
+   "msp": 5335,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2023-24",
+   "season": "Rabi",
+   "msp": 5440,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2024-25",
+   "season": "Rabi",
+   "msp": 5650,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2025-26",
+   "season": "Rabi",
+   "msp": 5650,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2026-27",
+   "season": "Rabi",
+   "msp": 5875,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2027-28",
+   "season": "Rabi",
+   "msp": 5958,
+   "source": "https://ddnews.gov.in/en/cabinet-approves-msp-hike-for-all-rabi-crops-for-2027-28-marketing-season/"
+  }
+ ],
+ "Groundnut": [
+  {
+   "year": "2013-14",
+   "season": "Kharif",
+   "msp": 4000,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2014-15",
+   "season": "Kharif",
+   "msp": 4000,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2015-16",
+   "season": "Kharif",
+   "msp": 4030,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2016-17",
+   "season": "Kharif",
+   "msp": 4220,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2017-18",
+   "season": "Kharif",
+   "msp": 4450,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2018-19",
+   "season": "Kharif",
+   "msp": 4890,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2019-20",
+   "season": "Kharif",
+   "msp": 5090,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2020-21",
+   "season": "Kharif",
+   "msp": 5275,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2021-22",
+   "season": "Kharif",
+   "msp": 5550,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2022-23",
+   "season": "Kharif",
+   "msp": 5850,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2023-24",
+   "season": "Kharif",
+   "msp": 6377,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2024-25",
+   "season": "Kharif",
+   "msp": 6783,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2025-26",
+   "season": "Kharif",
+   "msp": 7263,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2026-27",
+   "season": "Kharif",
+   "msp": 7517,
+   "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2260618&reg=48&lang=2"
+  }
+ ],
+ "Maize": [
+  {
+   "year": "2013-14",
+   "season": "Kharif",
+   "msp": 1310,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2014-15",
+   "season": "Kharif",
+   "msp": 1310,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2015-16",
+   "season": "Kharif",
+   "msp": 1325,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2016-17",
+   "season": "Kharif",
+   "msp": 1365,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2017-18",
+   "season": "Kharif",
+   "msp": 1425,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2018-19",
+   "season": "Kharif",
+   "msp": 1700,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2019-20",
+   "season": "Kharif",
+   "msp": 1760,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2020-21",
+   "season": "Kharif",
+   "msp": 1850,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2021-22",
+   "season": "Kharif",
+   "msp": 1870,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2022-23",
+   "season": "Kharif",
+   "msp": 1962,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2023-24",
+   "season": "Kharif",
+   "msp": 2090,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2024-25",
+   "season": "Kharif",
+   "msp": 2225,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2025-26",
+   "season": "Kharif",
+   "msp": 2400,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2026-27",
+   "season": "Kharif",
+   "msp": 2410,
+   "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2260618&reg=48&lang=2"
+  }
+ ],
+ "Cotton": [
+  {
+   "year": "2013-14",
+   "season": "Kharif",
+   "msp": 3700,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2014-15",
+   "season": "Kharif",
+   "msp": 3750,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2015-16",
+   "season": "Kharif",
+   "msp": 3800,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2016-17",
+   "season": "Kharif",
+   "msp": 3860,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2017-18",
+   "season": "Kharif",
+   "msp": 4020,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2018-19",
+   "season": "Kharif",
+   "msp": 5150,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2019-20",
+   "season": "Kharif",
+   "msp": 5255,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2020-21",
+   "season": "Kharif",
+   "msp": 5515,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2021-22",
+   "season": "Kharif",
+   "msp": 5726,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2022-23",
+   "season": "Kharif",
+   "msp": 6080,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2023-24",
+   "season": "Kharif",
+   "msp": 6620,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2025-26",
+   "season": "Kharif",
+   "msp": 7710,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2026-27",
+   "season": "Kharif",
+   "msp": 8267,
+   "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2260618&reg=48&lang=2"
+  }
+ ],
+ "Moong": [
+  {
+   "year": "2013-14",
+   "season": "Kharif",
+   "msp": 4500,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2014-15",
+   "season": "Kharif",
+   "msp": 4600,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2015-16",
+   "season": "Kharif",
+   "msp": 4850,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2016-17",
+   "season": "Kharif",
+   "msp": 5225,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2017-18",
+   "season": "Kharif",
+   "msp": 5575,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2018-19",
+   "season": "Kharif",
+   "msp": 6975,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2019-20",
+   "season": "Kharif",
+   "msp": 7050,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2020-21",
+   "season": "Kharif",
+   "msp": 7196,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2021-22",
+   "season": "Kharif",
+   "msp": 7275,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2022-23",
+   "season": "Kharif",
+   "msp": 7755,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2023-24",
+   "season": "Kharif",
+   "msp": 8558,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2024-25",
+   "season": "Kharif",
+   "msp": 8682,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2025-26",
+   "season": "Kharif",
+   "msp": 8768,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  }
+ ],
+ "Mustard": [
+  {
+   "year": "2013-14",
+   "season": "Rabi",
+   "msp": 3050,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2014-15",
+   "season": "Rabi",
+   "msp": 3100,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2015-16",
+   "season": "Rabi",
+   "msp": 3350,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2016-17",
+   "season": "Rabi",
+   "msp": 3700,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2017-18",
+   "season": "Rabi",
+   "msp": 4000,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2018-19",
+   "season": "Rabi",
+   "msp": 4200,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2019-20",
+   "season": "Rabi",
+   "msp": 4425,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2020-21",
+   "season": "Rabi",
+   "msp": 4650,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2021-22",
+   "season": "Rabi",
+   "msp": 5050,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2022-23",
+   "season": "Rabi",
+   "msp": 5450,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2023-24",
+   "season": "Rabi",
+   "msp": 5650,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2024-25",
+   "season": "Rabi",
+   "msp": 5950,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2025-26",
+   "season": "Rabi",
+   "msp": 5950,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2026-27",
+   "season": "Rabi",
+   "msp": 6200,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2027-28",
+   "season": "Rabi",
+   "msp": 6613,
+   "source": "https://ddnews.gov.in/en/cabinet-approves-msp-hike-for-all-rabi-crops-for-2027-28-marketing-season/"
+  }
+ ],
+ "Soybean": [
+  {
+   "year": "2013-14",
+   "season": "Kharif",
+   "msp": 2560,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2014-15",
+   "season": "Kharif",
+   "msp": 2560,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2015-16",
+   "season": "Kharif",
+   "msp": 2600,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2016-17",
+   "season": "Kharif",
+   "msp": 2775,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2017-18",
+   "season": "Kharif",
+   "msp": 3050,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2018-19",
+   "season": "Kharif",
+   "msp": 3399,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2019-20",
+   "season": "Kharif",
+   "msp": 3710,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2020-21",
+   "season": "Kharif",
+   "msp": 3880,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2021-22",
+   "season": "Kharif",
+   "msp": 3950,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2022-23",
+   "season": "Kharif",
+   "msp": 4300,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2023-24",
+   "season": "Kharif",
+   "msp": 4600,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2024-25",
+   "season": "Kharif",
+   "msp": 4892,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2025-26",
+   "season": "Kharif",
+   "msp": 5328,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2026-27",
+   "season": "Kharif",
+   "msp": 5708,
+   "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2260618&reg=48&lang=2"
+  }
+ ],
+ "Tur": [
+  {
+   "year": "2013-14",
+   "season": "Kharif",
+   "msp": 4300,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2014-15",
+   "season": "Kharif",
+   "msp": 4350,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2015-16",
+   "season": "Kharif",
+   "msp": 4625,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2016-17",
+   "season": "Kharif",
+   "msp": 5050,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2017-18",
+   "season": "Kharif",
+   "msp": 5450,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2018-19",
+   "season": "Kharif",
+   "msp": 5675,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2019-20",
+   "season": "Kharif",
+   "msp": 5800,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2020-21",
+   "season": "Kharif",
+   "msp": 6000,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2021-22",
+   "season": "Kharif",
+   "msp": 6300,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2022-23",
+   "season": "Kharif",
+   "msp": 6600,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2023-24",
+   "season": "Kharif",
+   "msp": 7000,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2024-25",
+   "season": "Kharif",
+   "msp": 7550,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2025-26",
+   "season": "Kharif",
+   "msp": 8000,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2026-27",
+   "season": "Kharif",
+   "msp": 8450,
+   "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2260618&reg=48&lang=2"
+  }
+ ],
+ "Wheat": [
+  {
+   "year": "2013-14",
+   "season": "Rabi",
+   "msp": 1400,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2014-15",
+   "season": "Rabi",
+   "msp": 1450,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2015-16",
+   "season": "Rabi",
+   "msp": 1525,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2016-17",
+   "season": "Rabi",
+   "msp": 1625,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2017-18",
+   "season": "Rabi",
+   "msp": 1735,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2018-19",
+   "season": "Rabi",
+   "msp": 1840,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2019-20",
+   "season": "Rabi",
+   "msp": 1925,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2020-21",
+   "season": "Rabi",
+   "msp": 1975,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2021-22",
+   "season": "Rabi",
+   "msp": 2015,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2022-23",
+   "season": "Rabi",
+   "msp": 2125,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2023-24",
+   "season": "Rabi",
+   "msp": 2275,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2024-25",
+   "season": "Rabi",
+   "msp": 2425,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2025-26",
+   "season": "Rabi",
+   "msp": 2425,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2026-27",
+   "season": "Rabi",
+   "msp": 2585,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2027-28",
+   "season": "Rabi",
+   "msp": 2610,
+   "source": "https://ddnews.gov.in/en/cabinet-approves-msp-hike-for-all-rabi-crops-for-2027-28-marketing-season/"
+  }
+ ],
+ "Paddy": [
+  {
+   "year": "2014-15",
+   "season": "Kharif",
+   "msp": 1360,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2015-16",
+   "season": "Kharif",
+   "msp": 1410,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2016-17",
+   "season": "Kharif",
+   "msp": 1470,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2017-18",
+   "season": "Kharif",
+   "msp": 1550,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2018-19",
+   "season": "Kharif",
+   "msp": 1750,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2019-20",
+   "season": "Kharif",
+   "msp": 1815,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2020-21",
+   "season": "Kharif",
+   "msp": 1868,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2021-22",
+   "season": "Kharif",
+   "msp": 1940,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2022-23",
+   "season": "Kharif",
+   "msp": 2040,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2023-24",
+   "season": "Kharif",
+   "msp": 2183,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2024-25",
+   "season": "Kharif",
+   "msp": 2300,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2025-26",
+   "season": "Kharif",
+   "msp": 2369,
+   "source": "herrrickshaw/india-mandi-arrivals (UPAG extract)"
+  },
+  {
+   "year": "2026-27",
+   "season": "Kharif",
+   "msp": 2441,
+   "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2260618&reg=48&lang=2"
+  }
+ ]
+}

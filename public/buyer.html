@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="hi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="robots" content="noindex">
+  <title>Confirm the lot · BoliSaathi</title>
+  <link rel="icon" href="/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/app.css">
+</head>
+<body>
+  <main class="verify buyer-page">
+    <div class="page-top"><p class="parchi-brand" lang="hi">बोलीसाथी</p><div id="langPick"></div></div>
+    <h1 id="bTitle"></h1>
+    <p class="kisan-sub" id="bIntro"></p>
+    <div id="bLot" aria-live="polite"></div>
+    <div class="buyer-actions" id="bActions" hidden>
+      <button class="btn yes wide" type="button" id="bAccept"></button>
+      <label class="setup-name"><span id="bWrong"></span>
+        <textarea id="bNote" rows="2" maxlength="300" dir="auto"></textarea>
+      </label>
+      <button class="btn ghost wide" type="button" id="bDispute"></button>
+    </div>
+    <p class="fc-note" id="bStatus" role="status"></p>
+    <p class="kisan-foot"><a href="/verify" id="bVerify"></a></p>
+  </main>
+  <script type="module" src="/js/buyer.js"></script>
+</body>
+</html>

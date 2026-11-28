@@ -1,0 +1,13 @@
+node_modules
+data
+.git
+.github
+.env
+test
+docs
+scripts/*
+!scripts/restore.js
+*.md
+.env.*
+data-*
+results

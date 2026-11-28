@@ -1,0 +1,66 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    name: Lint, tests and accuracy
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Lint
+        run: npm run lint
+      - name: Unit, security, seal and API end-to-end tests
+        run: npm test
+      - name: Understanding accuracy (fails below 90% of fields, tuned or held-out)
+        run: node scripts/eval.js --strict
+
+  browser:
+    name: Browser end to end
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Install Chromium
+        run: npx playwright-core install --with-deps chromium
+      - name: Boli to sealed parchi, buyer accepts, verify agrees
+        run: npm run test:browser
+
+  docker:
+    name: Docker starts with no keys
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build and start
+        run: docker compose up -d --build
+      - name: Wait for health
+        run: |
+          for i in $(seq 1 30); do
+            if curl -fsS http://localhost:3000/healthz; then exit 0; fi
+            sleep 2
+          done
+          docker compose logs
+          exit 1
+      - name: Main screen and API answer
+        run: |
+          curl -fsS http://localhost:3000/ | grep -q "BoliSaathi"
+          curl -fsS http://localhost:3000/api/status | grep -q '"store":"sqlite"'
+          curl -fsS "http://localhost:3000/api/advise?crop=Soybean&qty=40&from=indore" | grep -q "Ujjain APMC"
+          curl -fsS http://localhost:3000/api/verify/chain | grep -q '"valid":true'
+      - name: Logs
+        if: always()
+        run: docker compose logs
+      - name: Stop
+        if: always()
+        run: docker compose down -v

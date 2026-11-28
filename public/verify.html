@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="hi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <title>Verify a parchi · BoliSaathi</title>
+  <link rel="icon" href="/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/app.css">
+</head>
+<body>
+  <main class="verify">
+    <div class="page-top"><p class="parchi-brand" lang="hi">बोलीसाथी</p><div id="langPick"></div></div>
+    <h1 id="vTitle">Verify a parchi</h1>
+    <p class="kisan-sub" id="vIntro"></p>
+    <form class="k-type" id="vForm" autocomplete="off">
+      <label class="sr-only" for="vCode" id="vCodeLabel">Seal code</label>
+      <input id="vCode" type="text" autocapitalize="characters" spellcheck="false">
+      <button class="btn solid" type="submit" id="vBtn">Verify</button>
+    </form>
+    <div id="vResult" aria-live="polite"></div>
+    <p class="kisan-foot"><a href="/">BoliSaathi</a></p>
+  </main>
+  <script type="module" src="/js/verify.js"></script>
+</body>
+</html>

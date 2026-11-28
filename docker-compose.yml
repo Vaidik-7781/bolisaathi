@@ -1,0 +1,28 @@
+services:
+  bolisaathi:
+    build: .
+    image: bolisaathi:latest
+    container_name: bolisaathi
+    ports:
+      - "${HOST_PORT:-3000}:3000"   # HOST_PORT=3100 docker compose up, if 3000 is taken
+    environment:
+      # All optional. The app starts and works fully without any keys.
+      - DATA_GOV_IN_API_KEY=${DATA_GOV_IN_API_KEY:-}
+      - SARVAM_API_KEY=${SARVAM_API_KEY:-}
+      - WISPR_API_KEY=${WISPR_API_KEY:-}
+      - GEMINI_API_KEY=${GEMINI_API_KEY:-}
+      - GEMINI_MODEL=${GEMINI_MODEL:-gemini-2.5-flash}
+      # On any public deployment set the PIN(s), ALLOW_RESET=false and SEAL_SECRET:
+      - AGENT_PIN=${AGENT_PIN:-}
+      - CLERK_PINS=${CLERK_PINS:-}
+      - TRUST_PROXY=${TRUST_PROXY:-}
+      - ALLOW_RESET=${ALLOW_RESET:-true}
+      - SEAL_SECRET=${SEAL_SECRET:-}
+      - ANCHOR_WEBHOOK_URL=${ANCHOR_WEBHOOK_URL:-}
+      - STORE=${STORE:-}
+    volumes:
+      - bolisaathi-data:/app/data
+    restart: unless-stopped
+
+volumes:
+  bolisaathi-data:

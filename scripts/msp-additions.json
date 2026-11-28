@@ -1,0 +1,7 @@
+{
+  "_note": "Kharif 2026-27 MSPs from PIB, 13 May 2026. Merged over the data pack by build-seed.js.",
+  "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2260618&reg=48&lang=2",
+  "year": "2026-27",
+  "season": "Kharif",
+  "rows": { "Paddy": 2441, "Maize": 2410, "Tur": 8450, "Soybean": 5708, "Cotton": 8267, "Groundnut": 7517 }
+}

@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="hi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="Kahan bechein: ask by voice which mandi pays the most for your crop after transport and charges. Real Agmarknet prices, 13 Indian languages.">
+  <title>Kahan bechein? · BoliSaathi</title>
+  <link rel="icon" href="/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/app.css">
+</head>
+<body class="kisan-body">
+  <main class="kisan">
+    <header class="kisan-head">
+      <p class="parchi-brand" lang="hi">बोलीसाथी</p>
+      <h1 id="kTitle" dir="auto">कहाँ बेचें?</h1>
+      <p class="kisan-sub" id="kIntro">Ask which mandi gives you the most money after transport and charges. Real Agmarknet prices.</p>
+    </header>
+
+    <nav class="lang-pick" id="kLang" aria-label="Language"></nav>
+
+    <label class="k-field"><span id="kNearest">Your nearest mandi</span>
+      <select id="kFrom"></select>
+    </label>
+
+    <button class="k-mic" id="kMic" type="button"><span id="kMicLabel">दबाकर बोलें</span></button>
+    <p class="k-example" id="kExample"></p>
+    <form class="k-type" id="kForm" autocomplete="off">
+      <input id="kText" type="text" dir="auto" placeholder="Or type, or dictate with Wispr Flow">
+      <button class="btn solid" type="submit" id="kAskBtn">Ask</button>
+    </form>
+
+    <div class="crop-chips" id="kCrops"></div>
+    <label class="k-field k-qty"><span id="kQtyLabel">Quintal</span><input id="kQty" type="number" min="0.5" step="0.5" value="20" inputmode="decimal"></label>
+    <details class="k-more">
+      <summary id="kFareSummary">Vehicle and fare</summary>
+      <div class="k-row">
+        <label class="k-field"><span id="kFareLabel">Vehicle fare ₹ per km</span><input id="kFare" type="number" min="0" step="1" value="40" inputmode="decimal"></label>
+        <label class="k-field"><span id="kLoadLabel">Load per trip (quintal)</span><input id="kLoad" type="number" min="1" step="1" value="40" inputmode="decimal"></label>
+      </div>
+      <p class="k-calc" id="kCalc" aria-live="polite"></p>
+    </details>
+
+    <div class="says" id="kSays" aria-live="assertive"><span class="says-icon" aria-hidden="true"></span><div class="says-body"><p class="says-text" id="kSaysText" dir="auto"></p></div></div>
+    <div id="kResult"></div>
+    <p class="kisan-foot"><a href="/">BoliSaathi for commission agents</a></p>
+  </main>
+  <div class="toast" id="toast" role="status" hidden></div>
+  <script type="module" src="/js/kisan.js"></script>
+</body>
+</html>
