@@ -58,6 +58,7 @@ function render() {
   $('#kFareLabel').textContent = t(l, 'kFare');
   $('#kLoadLabel').textContent = t(l, 'kLoad');
   $('#kFareSummary').textContent = t(l, 'fareDetails');
+  $('#kAgentLink').textContent = t(l, 'forAgents');
   document.documentElement.dir = LANGS[l].dir || 'ltr';
   const c = K.crop || 'Soybean';
   $('#kExample').innerHTML = `${esc(t(l, 'sayIt'))}: <span dir="auto" lang="${l}">“${K.qty} ${esc(word(l, 'quintal'))} ${esc(cropName(c, l))}, ${esc(word(l, 'whereSell'))}”</span>`;

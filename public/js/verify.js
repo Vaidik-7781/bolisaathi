@@ -1,7 +1,7 @@
 // Verify a sealed parchi by link (?id=…&code=…) or by typing its seal code, in 13 languages.
 import { formatINR } from './parser.js';
 import { MANDIS } from './data.js';
-import { cropName, word } from './lang.js';
+import { cropName, dateLocale, word } from './lang.js';
 import { t } from './ui-text.js';
 import { esc } from './copy-view.js';
 import { pageLang, applyPageLang, languagePicker } from './page-lang.js';
@@ -31,9 +31,9 @@ function show(out) {
   const l = out.lot;
   const w = (k) => word(lang, k);
   const m = MANDIS.find((x) => x.id === l.mandi);
-  const when = new Date(l.created_at).toLocaleString('en-IN', { day: 'numeric', month: 'long', year: 'numeric', hour: 'numeric', minute: '2-digit' });
+  const when = new Date(l.created_at).toLocaleString(dateLocale(lang), { day: 'numeric', month: 'long', year: 'numeric', hour: 'numeric', minute: '2-digit' });
   const reason = { changed_after_sealing: 'vChanged', code_mismatch: 'vWrongCode', not_sealed: 'vNotSealed' }[out.reason];
-  const sealedAt = l.seal ? new Date(l.seal.sealed_at).toLocaleString('en-IN') : '';
+  const sealedAt = l.seal ? new Date(l.seal.sealed_at).toLocaleString(dateLocale(lang)) : '';
   box.innerHTML = `
     <div class="verdict ${out.valid ? 'good' : 'bad'}">
       <h2>${esc(t(lang, out.valid ? 'vGenuine' : 'vMismatch'))}</h2>

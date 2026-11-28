@@ -1,7 +1,7 @@
 // The buyer's side: accept the lot (or dispute it) from their own phone, in their language. The
 // link carries a private token that only the buyer was shown, as a QR on the clerk's screen.
 import { formatINR } from './parser.js';
-import { cropName, word } from './lang.js';
+import { cropName, dateLocale, word } from './lang.js';
 import { t } from './ui-text.js';
 import { esc } from './copy-view.js';
 import { pageLang, applyPageLang, languagePicker } from './page-lang.js';
@@ -29,7 +29,7 @@ function show(l) {
   lot = l;
   const ack = l.buyer_ack || { status: 'pending' };
   const w = (k) => word(lang, k);
-  const when = l.payment_due_at ? new Date(l.payment_due_at).toLocaleString('en-IN', { day: 'numeric', month: 'short', hour: 'numeric', minute: '2-digit' }) : '—';
+  const when = l.payment_due_at ? new Date(l.payment_due_at).toLocaleString(dateLocale(lang), { day: 'numeric', month: 'long', hour: 'numeric', minute: '2-digit' }) : '—';
   $('#bLot').innerHTML = `
     <div class="verdict ${ack.status === 'accepted' ? 'good' : ack.status === 'disputed' ? 'bad' : ''}">
       <h2>${esc(t(lang, ack.status === 'accepted' ? 'bAccepted' : ack.status === 'disputed' ? 'bDisputed' : 'bConfirm'))}</h2>
@@ -41,7 +41,7 @@ function show(l) {
         <dt>${esc(w('rate'))}</dt><dd><strong>₹${formatINR(l.rate_per_quintal)}</strong> / ${esc(w('quintal'))}</dd>
         <dt>${esc(w('total'))}</dt><dd><strong>₹${formatINR(l.total)}</strong></dd>
         <dt>${esc(w('buyer'))}</dt><dd dir="auto">${esc(l.buyer_name)}</dd>
-        <dt>${esc(t(lang, 'paymentDue'))}</dt><dd>${esc(when)}${l.rule?.payment?.text ? `<br><small dir="ltr">${esc(l.rule.payment.text)}</small>` : ''}</dd>
+        <dt>${esc(t(lang, 'paymentDue'))}</dt><dd>${esc(when)}${l.rule?.payment?.text && lang === 'en' ? `<br><small>${esc(l.rule.payment.text)}</small>` : ''}</dd>
         <dt>${esc(t(lang, 'sealCode'))}</dt><dd>${esc(l.seal?.code || '')}</dd>
       </dl>
     </div>`;
