@@ -151,3 +151,18 @@ test('accessibility: no WCAG 2 A/AA violations', async () => {
   }
   assert.deepEqual(found, []);
 });
+
+// "Find the best mandi" must work with the numbers already in the form (a step rule once blocked the default 40).
+test('where to sell answers with the default numbers', async () => {
+  const ctx = await browser.newContext({ viewport: { width: 1366, height: 900 } });
+  await ctx.addInitScript(() => localStorage.setItem('bs_settings', JSON.stringify({ v: 3, mandi: 'indore', lang: 'en' })));
+  const p = await page(ctx);
+  await p.goto(BASE);
+  await p.waitForFunction(() => window.__bolisaathi);
+  await p.click('.side-tab[data-view="bhav"]');
+  await p.waitForSelector('#adviceForm button[type=submit]');
+  assert.equal(await p.evaluate(() => document.querySelector('#adviceForm').checkValidity()), true);
+  await p.click('#adviceForm button[type=submit]');
+  await p.waitForSelector('.advice-best', { timeout: 10000 });
+  await ctx.close();
+});

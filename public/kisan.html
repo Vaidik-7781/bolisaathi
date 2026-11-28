@@ -31,12 +31,12 @@
     </form>
 
     <div class="crop-chips" id="kCrops"></div>
-    <label class="k-field k-qty"><span id="kQtyLabel">Quintal</span><input id="kQty" type="number" min="0.5" step="0.5" value="20" inputmode="decimal"></label>
+    <label class="k-field k-qty"><span id="kQtyLabel">Quintal</span><input id="kQty" type="number" min="0.1" step="any" value="20" inputmode="decimal"></label>
     <details class="k-more">
       <summary id="kFareSummary">Vehicle and fare</summary>
       <div class="k-row">
-        <label class="k-field"><span id="kFareLabel">Vehicle fare ₹ per km</span><input id="kFare" type="number" min="0" step="1" value="40" inputmode="decimal"></label>
-        <label class="k-field"><span id="kLoadLabel">Load per trip (quintal)</span><input id="kLoad" type="number" min="1" step="1" value="40" inputmode="decimal"></label>
+        <label class="k-field"><span id="kFareLabel">Vehicle fare ₹ per km</span><input id="kFare" type="number" min="0" step="any" value="40" inputmode="decimal"></label>
+        <label class="k-field"><span id="kLoadLabel">Load per trip (quintal)</span><input id="kLoad" type="number" min="1" step="any" value="40" inputmode="decimal"></label>
       </div>
       <p class="k-calc" id="kCalc" aria-live="polite"></p>
     </details>

@@ -71,9 +71,9 @@ export function renderBhav() {
     <section class="kahan" aria-label="Where to sell">
       <h3 lang="${l}" dir="auto">${esc(word(l, 'whereSell'))}</h3>
       <form class="kahan-form" id="adviceForm">
-        <label>${esc(word(l, 'quintal'))}<input id="adviceQty" type="number" min="0.1" step="0.5" inputmode="decimal" value="${esc(S.adviceQty)}"></label>
-        <label>${esc(t(l, 'kFare'))}<input id="adviceFare" type="number" min="0" step="1" inputmode="decimal" value="${esc(S.settings.vehicle?.fare_per_km ?? DEFAULT_VEHICLE.fare_per_km)}"></label>
-        <label>${esc(t(l, 'kLoad'))}<input id="adviceLoad" type="number" min="1" step="1" inputmode="decimal" value="${esc(S.settings.vehicle?.load_qtl ?? DEFAULT_VEHICLE.load_qtl)}"></label>
+        <label>${esc(word(l, 'quintal'))}<input id="adviceQty" type="number" min="0.1" step="any" inputmode="decimal" value="${esc(S.adviceQty)}"></label>
+        <label>${esc(t(l, 'kFare'))}<input id="adviceFare" type="number" min="0" step="any" inputmode="decimal" value="${esc(S.settings.vehicle?.fare_per_km ?? DEFAULT_VEHICLE.fare_per_km)}"></label>
+        <label>${esc(t(l, 'kLoad'))}<input id="adviceLoad" type="number" min="1" step="any" inputmode="decimal" value="${esc(S.settings.vehicle?.load_qtl ?? DEFAULT_VEHICLE.load_qtl)}"></label>
         <button class="btn solid" type="submit">${esc(t(l, 'findBest'))}</button>
       </form>
       <p class="k-calc">${esc(t(l, 'kCalc', { r: formatINR(S.settings.transport ?? DEFAULT_TRANSPORT) }))}</p>

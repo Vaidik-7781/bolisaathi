@@ -2,7 +2,7 @@
 // - App shell (HTML, CSS, JS, fonts): cache first, refreshed in the background.
 // - Read-only API (prices, advice, MSP, a parchi): network first, last good answer when offline.
 // - Writes are never cached: unsent parchis wait in the page's own queue and sync when back online.
-const VERSION = 'bolisaathi-v12';
+const VERSION = 'bolisaathi-v13';
 const SHELL = [
   '/', '/index.html', '/parchi.html', '/kisan.html', '/verify.html', '/check.html', '/report.html', '/buyer.html', '/jform.html', '/fieldtest.html', '/fieldtest-prompts.json',
   '/css/app.css', '/manifest.webmanifest', '/icon.svg',
